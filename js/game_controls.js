@@ -163,7 +163,7 @@ function getStats(currentPoke, rows, offset) {
 	currentPoke.level = 100;
 	var defaultIVs = {};
 	for (var i = 0; i < LEGACY_STATS[gen].length; i++) {
-		defaultIVs[LEGACY_STATS[gen][i]] = 0;
+		defaultIVs[LEGACY_STATS[gen][i]] = gen < 3 ? 15 : 31;
 	}
 	if (gen < 3) {
 		currentPoke.dvs = defaultIVs;
